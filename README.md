@@ -1,7 +1,4 @@
-<!-- ===================== HERO HEADER ===================== -->
-<div align="center">
-
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07090E,50:0F172A,100:0284C7&height=210&section=header&text=Ramagiri%20Manoj%20Kumar&fontSize=44&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=Pyth<!-- ===================== 1. HERO BANNER ===================== -->
+<!-- ===================== 1. HERO BANNER ===================== -->
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Ramagiri%20Manoj%20Kumar&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Python%20Full%20Stack%20Developer%20%7C%20Frontend%20Developer%20%7C%20AI%2FML%20Enthusiast&descSize=16&descAlignY=58" alt="Hero Banner" />
