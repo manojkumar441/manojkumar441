@@ -15,7 +15,7 @@
   <a href="https://leetcode.com/u/Manoj_kumar_441/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=07090E" alt="LeetCode" /></a>
   <a href="https://github.com/manojkumar441"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://manojkumar-portfolio-lime.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" /></a>
-  <a href="https://drive.google.com/file/d/1nlR1ca3v05Jjzvr5ktS4PzNIg0LQY-Fh/view?usp=drivesdk"><img src="https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" /></a>
+  <a href="https://drive.google.com/file/d/1lF6UmF3NSyJ4vAnTUywxlF6inIXuIVyx/view"><img src="https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" /></a>
 
   <br/><br/>
 
